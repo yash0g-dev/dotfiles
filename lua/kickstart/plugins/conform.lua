@@ -11,7 +11,7 @@ return {
       html = { "prettier" },
       cpp = {"clang-format"},
       c = {"clang-format"},
-      python = {"ruff _format"},
+      python = {"ruff_format"},
     },
 
     format_on_save = {
